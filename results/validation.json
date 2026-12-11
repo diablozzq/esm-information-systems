@@ -1,0 +1,19 @@
+{
+  "reference_agreement_sonnet_opus": {
+    "papers": 58,
+    "tags": 43,
+    "agreement": 0.9603047313552526,
+    "median_kappa": 0.8625592417061612
+  },
+  "open_decisions": {
+    "open": 38,
+    "by_field": {
+      "literature_type": 16,
+      "topics": 1,
+      "recall": 4,
+      "sampling": 17
+    },
+    "classified_by_claude": 35,
+    "not_reported": 3
+  }
+}

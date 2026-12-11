@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+rerun/
+pdfs/
+pipeline/quotes/node_modules/
+pipeline/quotes/package-lock.json

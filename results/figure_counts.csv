@@ -1,0 +1,38 @@
+category,total,n,share,figure,population
+Study,325,384,0.8463541666666666,7 literature type,all papers
+Software,56,384,0.14583333333333334,7 literature type,all papers
+Method,38,384,0.09895833333333333,7 literature type,all papers
+Literature Review,20,384,0.052083333333333336,7 literature type,all papers
+Behavioral Health,193,334,0.5778443113772455,8 IS topic,study or software papers
+User Experience,160,334,0.47904191616766467,8 IS topic,study or software papers
+Wearables,141,334,0.4221556886227545,8 IS topic,study or software papers
+ML,133,334,0.39820359281437123,8 IS topic,study or software papers
+Context Aware,101,334,0.3023952095808383,8 IS topic,study or software papers
+Medical,100,334,0.2994011976047904,8 IS topic,study or software papers
+Software Design,76,334,0.2275449101796407,8 IS topic,study or software papers
+Privacy,51,334,0.15269461077844312,8 IS topic,study or software papers
+Social Media,49,334,0.1467065868263473,8 IS topic,study or software papers
+Productivity,27,334,0.08083832335329341,8 IS topic,study or software papers
+Education,26,334,0.07784431137724551,8 IS topic,study or software papers
+IoT,25,334,0.0748502994011976,8 IS topic,study or software papers
+Collaboration,21,334,0.06287425149700598,8 IS topic,study or software papers
+Smart Environments,18,334,0.05389221556886228,8 IS topic,study or software papers
+Software Eng,13,334,0.038922155688622756,8 IS topic,study or software papers
+Gamification,11,334,0.03293413173652695,8 IS topic,study or software papers
+Hardware Design,8,334,0.023952095808383235,8 IS topic,study or software papers
+Virtual Reality,7,334,0.020958083832335328,8 IS topic,study or software papers
+LLM,7,334,0.020958083832335328,8 IS topic,study or software papers
+Cybersecurity,6,334,0.017964071856287425,8 IS topic,study or software papers
+Robots,2,334,0.005988023952095809,8 IS topic,study or software papers
+Enterprise Systems,1,334,0.0029940119760479044,8 IS topic,study or software papers
+Immediate Recall,108,172,0.627906976744186,9 maximum recall,ESM studies
+Hour Recall,27,172,0.1569767441860465,9 maximum recall,ESM studies
+Day Recall,34,172,0.19767441860465115,9 maximum recall,ESM studies
+Week Recall,2,172,0.011627906976744186,9 maximum recall,ESM studies
+Month Recall,0,172,0.0,9 maximum recall,ESM studies
+Not Specified,1,172,0.005813953488372093,9 maximum recall,ESM studies
+Random Time,59,172,0.3430232558139535,10 sampling method,ESM studies
+Fixed Time,56,172,0.32558139534883723,10 sampling method,ESM studies
+Event Contingent,40,172,0.23255813953488372,10 sampling method,ESM studies
+Convenience Time,15,172,0.0872093023255814,10 sampling method,ESM studies
+Not Specified,2,172,0.011627906976744186,10 sampling method,ESM studies

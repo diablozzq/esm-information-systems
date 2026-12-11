@@ -1,0 +1,9 @@
+{
+  "name": "esm-is-review-quotes",
+  "private": true,
+  "description": "PDF quote check for the classifier's evidence",
+  "license": "MIT",
+  "dependencies": {
+    "@xberg-io/xberg": "1.0.14"
+  }
+}

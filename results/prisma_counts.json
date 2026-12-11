@@ -1,0 +1,30 @@
+{
+  "publisher": 325,
+  "by_db": {
+    "ACM": 132,
+    "IEEE": 89,
+    "Elsevier": 71,
+    "TayloraAndFrancis": 12,
+    "Wiley": 8,
+    "AISLibrary": 6,
+    "Informs": 5,
+    "Sage": 2
+  },
+  "scopus": 169,
+  "identified": 494,
+  "both": 80,
+  "dup": 2,
+  "screened": 412,
+  "no_pdf": 16,
+  "late": 1,
+  "included": 384,
+  "non_journal": {
+    "conferencePaper": 8,
+    "book": 2,
+    "preprint": 1
+  },
+  "years": [
+    2003,
+    2025
+  ]
+}

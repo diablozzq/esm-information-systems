@@ -1,0 +1,6 @@
+Classification,Papers scored,Sensitivity,Specificity,Cohen's kappa
+Study type,384,1.00,0.69–0.79,0.77–0.86
+ESM claim,384,0.89–0.93,0.94–0.95,0.83–0.88
+IS and computing topic,334,0.87–0.90,0.96–0.98,0.75–0.88
+Recall window,153–161,0.78–0.90,0.94–0.98,0.62–0.82
+Sampling method,153–161,0.78–0.83,0.94–0.96,0.70–0.76
